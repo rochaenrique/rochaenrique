@@ -19,6 +19,9 @@ A calendar, task list and planner in one, written in C with no frameworks and no
 **[💸 financ](https://github.com/rochaenrique/financ)** · *TypeScript · Next.js · pdf-lib* · [live](https://financ-xi.vercel.app)
 The quickest way to compare bank proposals. Built during an internship for a Brazilian business: a custom PDF table parser pulls the payment schedule straight out of the bank's document, so nobody retypes it into a spreadsheet again. Money math has to be right, so it's covered by 128 unit tests (94% coverage) and 17 end-to-end tests, all run in CI on every push.
 
+**[🗓️ shed](https://github.com/rochaenrique/shed)** · *TypeScript · Next.js · HiGHS (WASM) · Tauri* · [site](https://enriquerb.com/shed)
+Splits your hours across your deadlines. A mixed-integer model decides how many hours go to which task on each day, and says plainly what doesn't fit. It runs on HiGHS in the browser, or on shed's own solver in the Windows app, which re-solves about 4× faster after an edit that leaves the last plan valid. Plans are versioned like git, with end-to-end encrypted sync. It's my first big project built with an AI agent (Claude Code): I set the direction and the UX.
+
 ### From the workbench
 
 Smaller things I built to learn how something works:
