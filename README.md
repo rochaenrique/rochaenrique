@@ -1,8 +1,8 @@
 ### Hi, I'm Enrique
 
-**I build software from the metal up.**
+**I like knowing how things work.**
 
-I'm a software engineering student who likes knowing how things actually work: hand-rolled C desktop apps with almost no libraries, a disassembler for a 40-year-old CPU, and production web tools for real businesses.
+I'm a software engineering student. So far that has meant hand-rolled C desktop apps with almost no libraries, a disassembler for a 40-year-old CPU, and production web tools for real businesses.
 
 *Mission: still taking over the world. First step: writing my own UI from scratch.*
 
