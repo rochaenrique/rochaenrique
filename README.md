@@ -40,7 +40,7 @@ Smaller things I built to learn how something works:
 
 - **archtor**: crowd simulation for architects. Drop in a CAD floor plan and watch an ORCA-driven crowd move through it, all in WebAssembly.
 - **ator**: the 3D Unity crowd simulator that came before it, with agents that get hungry, thirsty and caught in the rain.
-- **Verdi Data**: analytics dashboard for Mercado Livre sellers, running with a real client.
+- **Verdi Data**: analytics dashboard for marketplace sellers, running with a real client.
 - **TOK Object Generator**: a site for IB students, used by ~50,000 people since 2022.
 
 ---
