@@ -13,7 +13,7 @@ I'm a software engineering student. So far that has meant hand-rolled C desktop 
 
 ### What I'm building right now
 
-**[🌹 rose](https://github.com/rochaenrique/rose)** · *C · OpenGL / Vulkan · GLSL*
+**[🌹 rose](https://github.com/rochaenrique/rose)** · *C · OpenGL · GLSL*
 A calendar, task list and planner in one, written in C with no frameworks and no AI-written code. Platform layer, windowing, rendering, fonts and UI are all mine. It even has its own little expression language: views are defined by queries like `filter(events, now().date)`.
 
 **[💸 financ](https://github.com/rochaenrique/financ)** · *TypeScript · Next.js · pdf-lib* · [live](https://financ-xi.vercel.app)
@@ -45,4 +45,4 @@ Smaller things I built to learn how something works:
 
 ---
 
-<sub>C · TypeScript · React · Next.js · Node.js · OpenGL / GLSL · Odin · a bit of assembly</sub>
+<sub>C · C++ · Java · TypeScript · React · Next.js · Node.js · OpenGL / GLSL · Odin · a bit of assembly</sub>
